@@ -1,0 +1,14 @@
+{
+  "name": "visual-meeting-recorder",
+  "version": "1.0.0",
+  "description": "Capture screen and audio, transcribe, and send to Google Slides via GAS.",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/chrome": "^0.0.260",
+    "esbuild": "^0.19.0"
+  }
+}
